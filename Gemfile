@@ -6,4 +6,4 @@ source "https://rubygems.org"
 gemspec
 
 gem "ruby-lsp-rspec", "~> 0.1.28"
-gem "ruby-lsp", "~> 0.26.4"
+gem "ruby-lsp", "~> 0.26.9"
