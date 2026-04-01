@@ -28,7 +28,7 @@ Gem::Specification.new do |spec|
 
   # Runtime dependencies
   spec.add_dependency "csv", "~> 3.3"
-  spec.add_dependency "http", "~> 5.3"
+  spec.add_dependency "http", ">= 5.3", "< 7.0"
   spec.add_dependency "jwt", "~> 3.1"
 
   # Development dependencies
